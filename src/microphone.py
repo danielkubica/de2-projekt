@@ -12,7 +12,7 @@ FULL_SCALE = 65535      # read_u16() range
 class Microphone:
     """Samples the microphone in bursts of n samples at a fixed rate."""
 
-    def __init__(self, pin=26, fs=16000, n=512):
+    def __init__(self, pin=26, fs=16000, n=1024):
         """
         Initialize the ADC and the sample buffer.
 
