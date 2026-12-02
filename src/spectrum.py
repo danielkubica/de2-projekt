@@ -22,10 +22,17 @@ class Spectrum:
     def __init__(self, pin: int = 26, fs: int = 16000, n: int = 512,
                  bars_per_octave: int = 12, height: int = 30,
                  range_db: float = 40, gate_db: float = -45) -> None:
-        # n = samples per burst = FFT length (power of 2)
-        # height: bar height in pixels for a full bar
-        # range_db: how far below the loudest bar a bar is shown as empty
-        # gate_db: if even the loudest bar is below this, show nothing
+        """
+        Create the microphone and FFT and prepare the bins of each bar.
+
+        :param pin: Microphone ADC pin (26, 27 or 28).
+        :param fs: Sample rate in Hz.
+        :param n: Samples per burst = FFT length, power of 2 (256, 512, 1024).
+        :param bars_per_octave: Bars per octave. Default 12 (7 octaves = 84 bars).
+        :param height: Bar height in pixels for a full bar. Default 30.
+        :param range_db: How far below the loudest bar a bar is shown as empty [dB]. Default 40.
+        :param gate_db: If even the loudest bar is below this level [dBFS], all bars are 0. Default -45.
+        """
         self.mic = Microphone(pin, fs, n)
         self.fft = FFT(n)
         self.height = height
@@ -63,7 +70,10 @@ class Spectrum:
         self.top_db = -200              # loudest bar of the last frame [dBFS]
 
     def sample(self) -> None:
-        # record one burst and compute the bars (blocks for capture + FFT)
+        """
+        Record one burst and compute the bars.
+        Blocks for the capture (n / fs, 32 ms at 512 samples and 16 kHz) plus the FFT.
+        """
         self.mic.capture()
         mags = self.fft.compute(self.mic.buf)
 
@@ -93,5 +103,11 @@ class Spectrum:
             self.bars[i] = int(value * self.height + 0.5)  # -> whole pixels
 
     def get_bars(self) -> list[int]:
-        # 84 bar heights in pixels (0..height), lowest frequency first
+        """
+        Bar heights of the last `sample()`.
+
+        :return: List of 7 * bars_per_octave (84) integers 0..height, lowest
+                 frequency first. The same list is updated by every `sample()`,
+                 copy it (``list(bars)``) to keep an older frame.
+        """
         return self.bars
