@@ -1,13 +1,11 @@
 import machine
 import neopixel
 
-
-class LedStripDisplayMode(Enum):
+class LedStripDisplayMode:
   """Available display modes for :class:`LedStrip`."""
 
   SINGLE_COLOR_INTENSITY = 1
   MULTI_COLOR = 2
-
 
 class LedStrip:
   """Control a NeoPixel LED strip to visualize spectrum bar levels.
@@ -18,7 +16,7 @@ class LedStrip:
   :type num_leds: int
   :param mode: Display mode for rendering spectrum bars. Defaults to
       :attr:`LedStripDisplayMode.SINGLE_COLOR_INTENSITY`.
-  :type mode: LedStripDisplayMode
+  :type mode: int
   :param color: Base ``(r, g, b)`` tuple used in single-color mode. Defaults to
       ``(0, 128, 255)``.
   :type color: tuple[int, int, int]
@@ -31,13 +29,13 @@ class LedStrip:
       self,
       pin: int,
       num_leds: int = 40,
-      mode: LedStripDisplayMode = LedStripDisplayMode.SINGLE_COLOR_INTENSITY,
+      mode: int = LedStripDisplayMode.SINGLE_COLOR_INTENSITY,
       color: tuple[int, int, int] = (0, 128, 255),
       max_level: int = 255,
   ) -> None:
     """Initialize the GPIO pin, NeoPixel strip, and display settings."""
     self._num_leds: int = num_leds
-    self._mode: LedStripDisplayMode = mode
+    self._mode: int = mode
     self._color: tuple[int, int, int] = color
     self._max_level: int = max(1, max_level)
 

@@ -10,8 +10,8 @@ the previous one (62.5 Hz .. 8 kHz at fs = 16 kHz).
 """
 
 import math
-from microphone import Microphone
-from fft import FFT
+from .microphone import Microphone
+from .fft import FFT
 
 
 class Spectrum:
