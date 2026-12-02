@@ -19,8 +19,8 @@ class Spectrum:
     12 log-spaced bars per octave = 84 bars. Each bar = band energy in dBFS,
     shown relative to the loudest bar of the frame."""
 
-    def __init__(self, pin: int = 26, fs: int = 16000, n: int = 512,
-                 bars_per_octave: int = 12, height: int = 30,
+    def __init__(self, pin: int = 26, fs: int = 16000, n: int = 1024,
+                 bars_per_octave: int = 12, height: int = 40,
                  range_db: float = 40, gate_db: float = -45) -> None:
         """
         Create the microphone and FFT and prepare the bins of each bar.
