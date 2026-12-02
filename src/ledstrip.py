@@ -76,28 +76,50 @@ class LedStrip:
         out.append(sum(chunk) // len(chunk))
     return out
 
+  def _magnitude_color(self, level: int) -> tuple[int, int, int]:
+    """Map bar magnitude to a cool-to-warm RGB color (blue -> green -> red)."""
+    clamped = max(0, min(self._max_level, level))
+    pos = (clamped * 1020) // self._max_level
+    if pos < 256:
+      return (0, pos, 255)
+    if pos < 511:
+      return (0, 255, 510 - pos)
+    if pos < 766:
+      return (pos - 510, 255, 0)
+    return (255, 1020 - pos, 0)
+
+  def _scale_color(
+      self, color: tuple[int, int, int], level: int
+  ) -> tuple[int, int, int]:
+    """Scale an ``(r, g, b)`` color by ``level`` relative to ``max_level``."""
+    clamped = max(0, min(self._max_level, level))
+    r, g, b = color
+    return (
+        (r * clamped) // self._max_level,
+        (g * clamped) // self._max_level,
+        (b * clamped) // self._max_level,
+    )
+
   def _show_single(self, spectrum_bars: list[int]) -> None:
     """Render reduced levels as brightness variations of a single color.
 
     :param spectrum_bars: Reduced integer levels of length ``self._num_leds``.
     :type spectrum_bars: list[int]
     """
-    base_r, base_g, base_b = self._color
     for i, level in enumerate(spectrum_bars):
-      clamped = max(0, min(self._max_level, level))
-      self._np[i] = (
-          (base_r * clamped) // self._max_level,
-          (base_g * clamped) // self._max_level,
-          (base_b * clamped) // self._max_level,
-      )
+      self._np[i] = self._scale_color(self._color, level)
 
   def _show_multi(self, spectrum_bars: list[int]) -> None:
-    """Render reduced levels using multiple colors across the strip.
+    """Render reduced levels with color and brightness mapped to magnitude.
+
+    Low magnitudes render in dim blue, mid magnitudes in green/yellow, and
+    high magnitudes in bright red.
 
     :param spectrum_bars: Reduced integer levels of length ``self._num_leds``.
     :type spectrum_bars: list[int]
     """
-    # TODO: Implement this
+    for i, level in enumerate(spectrum_bars):
+      self._np[i] = self._scale_color(self._magnitude_color(level), level)
 
   def display(self, spectrum_bars: list[int], mode: str = "mean") -> None:
     """Reduce ``spectrum_bars``, update LED buffers, and push to the strip.
