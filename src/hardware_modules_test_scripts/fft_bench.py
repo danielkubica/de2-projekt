@@ -12,7 +12,7 @@ from microphone import Microphone
 from fft import FFT
 
 FS = 16000
-N = 512         # 256, 512 or 1024
+N = 1024         # 256, 512 or 1024
 
 # Pico W: regulator to PWM mode (removes the ~8.7 kHz interference)
 Pin("WL_GPIO1", Pin.OUT).value(1)
