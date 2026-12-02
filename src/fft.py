@@ -1,5 +1,6 @@
 """FFT (radix-2, Cooley-Tukey) for MicroPython."""
 
+import gc
 import math
 import micropython
 from array import array
@@ -91,30 +92,41 @@ class FFT:
     """Magnitude spectrum of n real samples (n = power of 2)."""
 
     def __init__(self, n=512):
+        gc.collect()
         self.n = n
+        h = n // 2
 
         bits = 0
         while (1 << bits) < n:
             bits += 1
 
-        self.rev = array('H', [reverse_bits(i, bits) for i in range(n)])
+        self.rev = array('H', bytearray(2 * n))
+        for i in range(n):
+            self.rev[i] = reverse_bits(i, bits)
 
-        cos = [math.cos(2 * math.pi * k / n) for k in range(n // 2)]
-        sin = [math.sin(2 * math.pi * k / n) for k in range(n // 2)]
-        win = [0.5 - 0.5 * math.cos(2 * math.pi * i / (n - 1)) for i in range(n)]
+        t = 'f' if MODE == "float" else 'i'
+        self.cos = array(t, bytearray(4 * h))
+        self.sin = array(t, bytearray(4 * h))
+        self.window = array(t, bytearray(4 * n))
+        self.re = array(t, bytearray(4 * n))
+        self.im = array(t, bytearray(4 * n))
 
-        if MODE == "float":
-            self.cos = array('f', cos)
-            self.sin = array('f', sin)
-            self.window = array('f', win)
-            self.re = array('f', [0] * n)
-            self.im = array('f', [0] * n)
-        else:
-            self.cos = array('i', [int(round(v * 16384)) for v in cos])
-            self.sin = array('i', [int(round(v * 16384)) for v in sin])
-            self.window = array('i', [int(round(v * 16384)) for v in win])
-            self.re = array('i', [0] * n)
-            self.im = array('i', [0] * n)
+        for k in range(h):
+            c = math.cos(2 * math.pi * k / n)
+            s = math.sin(2 * math.pi * k / n)
+            if MODE == "float":
+                self.cos[k] = c
+                self.sin[k] = s
+            else:
+                self.cos[k] = int(round(c * 16384))
+                self.sin[k] = int(round(s * 16384))
+        for i in range(n):
+            v = 0.5 - 0.5 * math.cos(2 * math.pi * i / (n - 1))
+            if MODE == "float":
+                self.window[i] = v
+            else:
+                self.window[i] = int(round(v * 16384))
+        gc.collect()
 
     def compute(self, samples):
         if MODE == "float":
