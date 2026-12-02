@@ -5,7 +5,7 @@ import math
 import micropython
 from array import array
 
-MODE = "float"      # "float", "int" or "viper"
+MODE = "viper"      # "float", "int" or "viper"
 
 
 def reverse_bits(x, bits):
