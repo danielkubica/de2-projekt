@@ -4,14 +4,87 @@ import math
 import micropython
 from array import array
 
+MODE = "float"      # "float", "int" or "viper"
+
 
 def reverse_bits(x, bits):
-    # reverse the lowest `bits` bits of x (bits = 3: 001 -> 100)
     r = 0
     for _ in range(bits):
         r = (r << 1) | (x & 1)
         x >>= 1
     return r
+
+
+@micropython.viper
+def _fft_viper(x: ptr16, re: ptr32, im: ptr32, rev: ptr16, w: ptr32,
+               cs: ptr32, sn: ptr32, n: int, mean: int) -> int:
+    p = 0
+    i = 0
+    while i < n:
+        d = int(x[i]) - mean
+        if d < 0:
+            d = 0 - d
+        if d > p:
+            p = d
+        i += 1
+    r = 0
+    while (1 << r) < p:
+        r += 1
+
+    i = 0
+    while i < n:
+        j = int(rev[i])
+        re[j] = ((int(x[i]) - mean) * w[i]) >> r
+        im[j] = 0
+        i += 1
+
+    e = 0
+    size = 2
+    step = n >> 1
+    while size <= n:
+        m = 0
+        i = 0
+        while i < n:
+            v = re[i]
+            if v < 0:
+                v = 0 - v
+            if v > m:
+                m = v
+            v = im[i]
+            if v < 0:
+                v = 0 - v
+            if v > m:
+                m = v
+            i += 1
+        sh = 0
+        if m >= 4096:
+            sh = 1
+            e += 1
+
+        half = size >> 1
+        start = 0
+        while start < n:
+            k = 0
+            while k < half:
+                a = start + k
+                b = a + half
+                c = cs[k * step]
+                s = sn[k * step]
+                yr = re[b]
+                yi = im[b]
+                tr = (c * yr + s * yi) >> 14
+                ti = (c * yi - s * yr) >> 14
+                xr = re[a]
+                xi = im[a]
+                re[a] = (xr + tr) >> sh
+                im[a] = (xi + ti) >> sh
+                re[b] = (xr - tr) >> sh
+                im[b] = (xi - ti) >> sh
+                k += 1
+            start += size
+        size <<= 1
+        step >>= 1
+    return r + e
 
 
 class FFT:
@@ -20,57 +93,155 @@ class FFT:
     def __init__(self, n=512):
         self.n = n
 
-        bits = 0                                    # log2(n) = number of stages
+        bits = 0
         while (1 << bits) < n:
             bits += 1
 
-        # input goes in bit-reversed order, so the output comes out in order
         self.rev = array('H', [reverse_bits(i, bits) for i in range(n)])
 
-        # twiddle factors W^k = cos - j*sin
-        self.cos = array('f', [math.cos(2 * math.pi * k / n) for k in range(n // 2)])
-        self.sin = array('f', [math.sin(2 * math.pi * k / n) for k in range(n // 2)])
+        cos = [math.cos(2 * math.pi * k / n) for k in range(n // 2)]
+        sin = [math.sin(2 * math.pi * k / n) for k in range(n // 2)]
+        win = [0.5 - 0.5 * math.cos(2 * math.pi * i / (n - 1)) for i in range(n)]
 
-        # Hann window, stops a tone from smearing into neighbouring bins
-        self.window = array('f', [0.5 - 0.5 * math.cos(2 * math.pi * i / (n - 1))
-                                  for i in range(n)])
+        if MODE == "float":
+            self.cos = array('f', cos)
+            self.sin = array('f', sin)
+            self.window = array('f', win)
+            self.re = array('f', [0] * n)
+            self.im = array('f', [0] * n)
+        else:
+            self.cos = array('i', [int(round(v * 16384)) for v in cos])
+            self.sin = array('i', [int(round(v * 16384)) for v in sin])
+            self.window = array('i', [int(round(v * 16384)) for v in win])
+            self.re = array('i', [0] * n)
+            self.im = array('i', [0] * n)
 
-        self.re = array('f', [0] * n)               # real part
-        self.im = array('f', [0] * n)               # imaginary part
-
-    @micropython.native     # compiled to machine code instead of bytecode (faster)
     def compute(self, samples):
-        # returns n/2 magnitudes, bin k is at k * fs / n Hz
+        if MODE == "float":
+            return self._float(samples)
+        if MODE == "int":
+            e = self._int(samples)
+        else:
+            e = _fft_viper(samples, self.re, self.im, self.rev, self.window,
+                           self.cos, self.sin, self.n, sum(samples) // self.n)
+        re, im = self.re, self.im
+        scale = (1 << e) / 16384
+        return [math.sqrt(re[k] * re[k] + im[k] * im[k]) * scale for k in range(self.n // 2)]
+
+    @micropython.native
+    def _float(self, samples):
         n = self.n
         re, im = self.re, self.im
-        cos, sin = self.cos, self.sin               # local copies = faster lookups
-        rev, window = self.rev, self.window
+        cs, sn = self.cos, self.sin
+        rev, w = self.rev, self.window
 
-        # remove DC (1.65 V bias), apply window, load bit-reversed
         mean = sum(samples) / n
         for i in range(n):
             j = rev[i]
-            re[j] = (samples[i] - mean) * window[i]
+            re[j] = (samples[i] - mean) * w[i]
             im[j] = 0.0
 
-        # butterfly stages: 2-point DFTs -> 4-point -> ... -> n-point
-        size = 2
+        for a in range(0, n, 2):
+            xr = re[a]
+            yr = re[a + 1]
+            re[a] = xr + yr
+            re[a + 1] = xr - yr
+
+        size = 4
         while size <= n:
-            half = size // 2
+            half = size >> 1
             step = n // size
+            for start in range(0, n, size):
+                b = start + half
+                xr = re[start]
+                xi = im[start]
+                yr = re[b]
+                yi = im[b]
+                re[start] = xr + yr
+                im[start] = xi + yi
+                re[b] = xr - yr
+                im[b] = xi - yi
+                for k in range(1, half):
+                    a = start + k
+                    b = a + half
+                    c = cs[k * step]
+                    s = sn[k * step]
+                    yr = re[b]
+                    yi = im[b]
+                    tr = c * yr + s * yi
+                    ti = c * yi - s * yr
+                    xr = re[a]
+                    xi = im[a]
+                    re[a] = xr + tr
+                    im[a] = xi + ti
+                    re[b] = xr - tr
+                    im[b] = xi - ti
+            size <<= 1
+
+        return [math.sqrt(re[k] * re[k] + im[k] * im[k]) for k in range(n >> 1)]
+
+    @micropython.native
+    def _int(self, samples):
+        n = self.n
+        re, im = self.re, self.im
+        cs, sn = self.cos, self.sin
+        rev, w = self.rev, self.window
+
+        mean = sum(samples) // n
+        p = 0
+        for v in samples:
+            d = v - mean
+            if d < 0:
+                d = -d
+            if d > p:
+                p = d
+        r = 0
+        while (1 << r) < p:
+            r += 1
+
+        for i in range(n):
+            j = rev[i]
+            re[j] = ((samples[i] - mean) * w[i]) >> r
+            im[j] = 0
+
+        e = 0
+        size = 2
+        step = n >> 1
+        while size <= n:
+            m = 0
+            for i in range(n):
+                v = re[i]
+                if v < 0:
+                    v = -v
+                if v > m:
+                    m = v
+                v = im[i]
+                if v < 0:
+                    v = -v
+                if v > m:
+                    m = v
+            sh = 0
+            if m >= 4096:
+                sh = 1
+                e += 1
+
+            half = size >> 1
             for start in range(0, n, size):
                 for k in range(half):
                     a = start + k
                     b = a + half
-                    c = cos[k * step]
-                    s = sin[k * step]
-                    tr = c * re[b] + s * im[b]      # t = W * x[b]
-                    ti = c * im[b] - s * re[b]
-                    re[b] = re[a] - tr              # x[b] = x[a] - t
-                    im[b] = im[a] - ti
-                    re[a] = re[a] + tr              # x[a] = x[a] + t
-                    im[a] = im[a] + ti
-            size *= 2
-
-        # magnitudes, first half only (second half is a mirror for real input)
-        return [math.sqrt(re[k] * re[k] + im[k] * im[k]) for k in range(n // 2)]
+                    c = cs[k * step]
+                    s = sn[k * step]
+                    yr = re[b]
+                    yi = im[b]
+                    tr = (c * yr + s * yi) >> 14
+                    ti = (c * yi - s * yr) >> 14
+                    xr = re[a]
+                    xi = im[a]
+                    re[a] = (xr + tr) >> sh
+                    im[a] = (xi + ti) >> sh
+                    re[b] = (xr - tr) >> sh
+                    im[b] = (xi - ti) >> sh
+            size <<= 1
+            step >>= 1
+        return r + e
