@@ -108,16 +108,19 @@ contribute to other parts of the project, as time goes on.
 ### Directory structure
 
 ```
-├── readme_assets 
+├── readme_assets
 └── src
+    ├── audio
     ├── hardware_modules_test_scripts
     └── lib
 ```
 	
-Source code will be stored inside `/src`. `/src/lib` is for external
+All source code is stored inside `/src`. `/src/lib` is for external
 libraries, like the MicroPython Nokia 5110 PCD8544 84x48 LCD driver
 library (`/src/lib/pcd8544.py`). `/src/hardware_module_test_scripts`
-stores testing scripts for the various hardware modules.
+stores testing scripts for the various hardware modules. Other
+directories, like `/src/audio` store functionality of a module which
+comprises of multiple files (to not clutter the root /src directory).
 
 ### Checklist
 
