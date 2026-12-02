@@ -19,8 +19,9 @@ class Spectrum:
     12 log-spaced bars per octave = 84 bars. Each bar = band energy in dBFS,
     shown relative to the loudest bar of the frame."""
 
-    def __init__(self, pin=26, fs=16000, n=512, bars_per_octave=12,
-                 height=30, range_db=40, gate_db=-45):
+    def __init__(self, pin: int = 26, fs: int = 16000, n: int = 512,
+                 bars_per_octave: int = 12, height: int = 30,
+                 range_db: float = 40, gate_db: float = -45) -> None:
         # n = samples per burst = FFT length (power of 2)
         # height: bar height in pixels for a full bar
         # range_db: how far below the loudest bar a bar is shown as empty
@@ -61,7 +62,7 @@ class Spectrum:
         self.bars = [0] * self.n_bars
         self.top_db = -200              # loudest bar of the last frame [dBFS]
 
-    def sample(self):
+    def sample(self) -> None:
         # record one burst and compute the bars (blocks for capture + FFT)
         self.mic.capture()
         mags = self.fft.compute(self.mic.buf)
@@ -91,6 +92,6 @@ class Spectrum:
             value = max(0.0, min(1.0, value))
             self.bars[i] = int(value * self.height + 0.5)  # -> whole pixels
 
-    def get_bars(self):
+    def get_bars(self) -> list[int]:
         # 84 bar heights in pixels (0..height), lowest frequency first
         return self.bars
