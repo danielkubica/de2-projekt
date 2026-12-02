@@ -50,15 +50,31 @@ will share GND with the RP Pico W for common ground.
 | Nokia 5110 module            | [doc](https://cdn.sparkfun.com/assets/b/1/b/e/f/Nokia5110.pdf)                                 |
 | NeoPixel Strip (WS2812 LEDs) | [doc](https://www.alldatasheet.com/datasheet-pdf/pdf/1179113/WORLDSEMI/WS2812B.html)           |
 
+### Program flow
 
-### Diagram of a proposed main loop of the program
+At this stage, the program runs sequentially on a single core (`Core
+0`) and does not yet use the RP Pico's second core. Each iteration
+follows a straightforward pipeline:
 
-![Software main loop diagram](/readme_assets/software_diagram.svg)
+1. **Capture:** Read a burst of microphone samples into the buffer.
+2. **Analyze:** Compute the FFT, calculate band energies in dBFS, and
+   normalize bar heights.
+3. **Display:** Draw the updated bar heights to the screen.
 
-So far, we don't expect any "user input". This is so far a simple main
-loop where we sample data (which is a blocking process, since it needs
-to continuously sample the data for the given duration of the sampling
-time) and then process it by other modules. 
+#### Why single-core for now
+Although `capture()` and FFT processing block the loop during each
+frame, keeping everything on one core makes the early architecture
+simpler and easier to maintain:
+
+* **Clearer control flow and debugging:** Execution order is
+  deterministic, making timing, frame rates, and errors easier to
+  trace.
+* **No concurrency hazards yet:** Avoiding `_thread` and cross-core
+  queues eliminates lock management, race conditions, and accidental
+  in-place buffer mutation while rendering.
+* **Easy future split:** Because sampling, FFT calculation, and
+  display drawing are already separated by step, moving capture/FFT
+  onto `Core 1` can be done later on if needed.
 
 ### Tooling and micropython libraries in use
 
@@ -113,9 +129,12 @@ Week 1:
 Week 2:
 - [x] Testing of hardware modules
 - [x] Updated wiring/software diagrams
-- [ ] Initial class structure/APIs
+- [x] Initial class structure/APIs
 
 Week 3:
+- [x] Finilized the Spectrum class
+- [x] Initial LedStrip class 
+- [ ] Inital NokiaDisplay class
 
 ---
 
