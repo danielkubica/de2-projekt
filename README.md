@@ -74,7 +74,7 @@ simpler and easier to maintain:
   in-place buffer mutation while rendering.
 * **Easy future split:** Because sampling, FFT calculation, and
   display drawing are already separated by step, moving capture/FFT
-  onto `Core 1`.
+  onto `Core 1` can be done later on if needed.
 
 ### Tooling and micropython libraries in use
 
