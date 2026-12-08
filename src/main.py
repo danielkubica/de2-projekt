@@ -4,7 +4,7 @@ from audio.spectrum import Spectrum
 from ledstrip import LedStrip, LedStripDisplayMode
 from nokiadisplay import NokiaDisplay, NokiaDisplayMode
 
-SPECTRUM_MAX_LEVEL = 30
+SPECTRUM_MAX_LEVEL = 40
 MIC_PIN_NUM = 26
 LED_PIN_NUM = 16
 
@@ -19,7 +19,7 @@ def main():
   strip = LedStrip(
       pin=LED_PIN_NUM,
       num_leds=40,
-      mode=LedStripDisplayMode.SINGLE_COLOR_INTENSITY,
+      mode=LedStripDisplayMode.MULTI_COLOR,
       color=(0, 128, 255),
       max_level=SPECTRUM_MAX_LEVEL,
   )
@@ -33,8 +33,8 @@ def main():
   while True:
     spectrum.sample()
     bars = spectrum.get_bars()
-    strip.display(spectrum_bars=bars, mode="mean")
-    lcd.display(spectrum_bars=bars, mode="mean")
+    strip.display(spectrum_bars=bars, mode="max")
+    lcd.display(spectrum_bars=bars, mode="max")
 
 
 if __name__ == "__main__":
