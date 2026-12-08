@@ -1,0 +1,908 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 551 527" width="551" height="527">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m-213-186h1684v1191h-1684z"/>
+		</clipPath>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+		.s0 { fill: none;stroke: #840000;stroke-linecap: round;stroke-linejoin: round;stroke-width: .9 } 
+		.t1 { font-size: 7px;fill: #840000;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.t2 { font-size: 9px;fill: #840000;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.t3 { font-size: 9px;line-height: 0px;fill: #840000;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.t4 { font-size: 11px;line-height: 0px;fill: #840000;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.t5 { font-size: 7px;line-height: 0px;fill: #006464;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.s6 { fill: #ffffc2;stroke: #840000;stroke-linecap: round;stroke-linejoin: round;stroke-width: .9 } 
+		.s7 { fill: #ffffc2;stroke: #840000;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.4 } 
+		.t8 { font-size: 7px;line-height: 0px;fill: #a90000;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.s9 { fill: none;stroke: #009600;stroke-linecap: round;stroke-linejoin: round;stroke-width: .9 } 
+		.s10 { fill: none;stroke: #000084;stroke-linecap: round;stroke-linejoin: round;stroke-width: .9 } 
+	</style>
+	<g id="Page 1" clip-path="url(#cp1)">
+		<path id="Path 1" class="s0" d="m790.48 755.55h612.28v181.42h-612.28zm-946.79-884.45h1570.41v1077.2h-1570.41zm11.34 11.34h1547.73v1054.53h-1547.73zm272.13 0v-11.34m283.46 11.34v-11.34m283.47 11.34v-11.34m283.46 11.34v-11.34m283.47 11.34v-11.34"/>
+		<text id="1" transform="translate(-14.7,-117.6)">
+			<tspan x="0" y="0" class="t1">1
+</tspan>
+		</text>
+		<text id="2" transform="translate(268.7,-117.6)">
+			<tspan x="0" y="0" class="t1">2
+</tspan>
+		</text>
+		<text id="3" transform="translate(552.2,-117.6)">
+			<tspan x="0" y="0" class="t1">3
+</tspan>
+		</text>
+		<text id="4" transform="translate(835.6,-117.6)">
+			<tspan x="0" y="0" class="t1">4
+</tspan>
+		</text>
+		<text id="5" transform="translate(1119.1,-117.6)">
+			<tspan x="0" y="0" class="t1">5
+</tspan>
+		</text>
+		<text id="6" transform="translate(1402.6,-117.6)">
+			<tspan x="0" y="0" class="t1">6
+</tspan>
+		</text>
+		<path id="Path 8" class="s0" d="m127.16 936.97v11.34m283.46-11.34v11.34m283.47-11.34v11.34m283.46-11.34v11.34m283.47-11.34v11.34"/>
+		<text id="1" transform="translate(-14.7,948.2)">
+			<tspan x="0" y="0" class="t1">1
+</tspan>
+		</text>
+		<text id="2" transform="translate(268.7,948.2)">
+			<tspan x="0" y="0" class="t1">2
+</tspan>
+		</text>
+		<text id="3" transform="translate(552.2,948.2)">
+			<tspan x="0" y="0" class="t1">3
+</tspan>
+		</text>
+		<text id="4" transform="translate(835.6,948.2)">
+			<tspan x="0" y="0" class="t1">4
+</tspan>
+		</text>
+		<text id="5" transform="translate(1119.1,948.2)">
+			<tspan x="0" y="0" class="t1">5
+</tspan>
+		</text>
+		<text id="6" transform="translate(1402.6,948.2)">
+			<tspan x="0" y="0" class="t1">6
+</tspan>
+		</text>
+		<path id="Path 15" class="s0" d="m-156.31 154.57h11.34m-11.34 283.46h11.34m-11.34 283.46h11.34"/>
+		<text id="A" transform="translate(-154.5,18.4)">
+			<tspan x="0" y="0" class="t1">A
+</tspan>
+		</text>
+		<text id="B" transform="translate(-155.1,301.9)">
+			<tspan x="0" y="0" class="t1">B
+</tspan>
+		</text>
+		<text id="C" transform="translate(-155.1,585.4)">
+			<tspan x="0" y="0" class="t1">C
+</tspan>
+		</text>
+		<text id="D" transform="translate(-155.1,868.8)">
+			<tspan x="0" y="0" class="t1">D
+</tspan>
+		</text>
+		<path id="Path 20" class="s0" d="m1414.1 154.57h-11.34m11.34 283.46h-11.34m11.34 283.46h-11.34"/>
+		<text id="A" transform="translate(1404.5,18.4)">
+			<tspan x="0" y="0" class="t1">A
+</tspan>
+		</text>
+		<text id="B" transform="translate(1404,301.9)">
+			<tspan x="0" y="0" class="t1">B
+</tspan>
+		</text>
+		<text id="C" transform="translate(1404,585.4)">
+			<tspan x="0" y="0" class="t1">C
+</tspan>
+		</text>
+		<text id="D" transform="translate(1404,868.8)">
+			<tspan x="0" y="0" class="t1">D
+</tspan>
+		</text>
+		<text id="Date: " transform="translate(920.6,915.6)">
+			<tspan x="0" y="0" class="t2">Date: 
+</tspan>
+		</text>
+		<path id="Path 26" fill-rule="evenodd" class="s0" d="m790.48 917.13h612.28"/>
+		<text id="KiCad E.D.A. 10.0.8" transform="translate(795.9,931.5)">
+			<tspan x="0" y="0" class="t2">KiCad E.D.A. 10.0.8
+</tspan>
+		</text>
+		<path id="Path 28" fill-rule="evenodd" class="s0" d="m790.48 900.12h612.28"/>
+		<text id="Rev:  Size: A4" transform="translate(796,909.7)">
+			<tspan x="496.7" y="6.8" class="t2">Rev: </tspan><tspan  y="6.8" class="t3">
+</tspan>
+			<tspan x="0" y="6.9" class="t3">Size: A4
+</tspan>
+		</text>
+		<text id="Id: 1/1" transform="translate(1277.8,931.5)">
+			<tspan x="0" y="0" class="t3">Id: 1/1
+</tspan>
+		</text>
+		<path id="Path 31" fill-rule="evenodd" class="s0" d="m790.48 877.44h612.28"/>
+		<text id="Title: " style="transform: matrix(1,0,-0.125,1,796.008,896.202)">
+			<tspan x="0" y="0" class="t4">Title: 
+</tspan>
+		</text>
+		<text id="File: de2_projekt_schematic.kica" transform="translate(795.9,873.7)">
+			<tspan x="0" y="0" class="t3">File: de2_projekt_schematic.kicad_sch
+</tspan>
+		</text>
+		<path id="Path 34" fill-rule="evenodd" class="s0" d="m790.48 843.43h612.28"/>
+		<text id="Sheet: /" transform="translate(795.9,858.4)">
+			<tspan x="0" y="0" class="t3">Sheet: /
+</tspan>
+		</text>
+		<path id="Path 36" class="s0" d="m903.86 900.12v17.01m362.84-17.01v36.85m-828.82-805.76l4.32-7.2m0 0l4.32 7.2m-4.32 7.2v-14.4"/>
+		<text id="External +3.3V Power Supply" transform="translate(437.7,118)">
+			<tspan x="0" y="0" class="t5">External +3.3V Power Supply
+</tspan>
+		</text>
+		<path id="Path 38" fill-rule="evenodd" class="s0" d="m111 188.81v7.2h7.2l-7.2 7.2-7.2-7.2h7.2"/>
+		<text id="GND" transform="translate(119.5,205.8)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<path id="Path 40" class="s6" d="m125.4 88.01h-115.2v79.2h115.2z"/>
+		<path id="Path 41" class="s0" d="m118.2 102.41h-100.8v36h100.8zm-7.2-7.2c0-1.99 1.61-3.6 3.6-3.6 1.99 0 3.6 1.61 3.6 3.6 0 1.98-1.61 3.6-3.6 3.6-1.99 0-3.6-1.62-3.6-3.6zm0 36v7.2m-7.2 0v-14.4m-7.2 14.4v-7.2m-7.2 7.2v-21.6m-7.2 21.6v-28.8m-7.2 28.8v-14.4m-7.2 14.4v-14.4m-7.2 14.4v-14.4m-7.2 14.4v-7.2m-14.4 7.2v-28.8m-21.6-14.4c0-1.99 1.61-3.6 3.6-3.6 1.99 0 3.6 1.61 3.6 3.6 0 1.98-1.61 3.6-3.6 3.6-1.99 0-3.6-1.62-3.6-3.6zm93.6 72v14.4"/>
+		<text id="GND" style="transform: matrix(0,-1,1,0,116.463,164.48)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<path id="Path 43" fill-rule="evenodd" class="s0" d="m96.6 167.21v14.4"/>
+		<text id="RST" style="transform: matrix(0,-1,1,0,102.063,164.48)">
+			<tspan x="0" y="0" class="t5">RST
+</tspan>
+		</text>
+		<path id="Path 45" fill-rule="evenodd" class="s0" d="m82.2 167.21v14.4"/>
+		<text id="CS" style="transform: matrix(0,-1,1,0,87.663,164.48)">
+			<tspan x="0" y="0" class="t5">CS
+</tspan>
+		</text>
+		<path id="Path 47" fill-rule="evenodd" class="s0" d="m67.8 88.01v-14.4"/>
+		<text id="VCC" style="transform: matrix(0,-1,1,0,73.263,112.748)">
+			<tspan x="0" y="0" class="t5">VCC
+</tspan>
+		</text>
+		<path id="Path 49" fill-rule="evenodd" class="s0" d="m67.8 167.21v14.4"/>
+		<text id="D/C" style="transform: matrix(0,-1,1,0,73.263,164.48)">
+			<tspan x="0" y="0" class="t5">D/C
+</tspan>
+		</text>
+		<path id="Path 51" fill-rule="evenodd" class="s0" d="m53.4 167.21v14.4"/>
+		<text id="BL" style="transform: matrix(0,-1,1,0,58.863,164.48)">
+			<tspan x="0" y="0" class="t5">BL
+</tspan>
+		</text>
+		<path id="Path 53" fill-rule="evenodd" class="s0" d="m39 167.21v14.4"/>
+		<text id="SCK" style="transform: matrix(0,-1,1,0,44.463,164.48)">
+			<tspan x="0" y="0" class="t5">SCK
+</tspan>
+		</text>
+		<path id="Path 55" fill-rule="evenodd" class="s0" d="m24.6 167.21v14.4"/>
+		<text id="DIN" style="transform: matrix(0,-1,1,0,30.063,164.48)">
+			<tspan x="0" y="0" class="t5">DIN
+</tspan>
+		</text>
+		<text id="PCD8544" transform="translate(82.2,83.4)">
+			<tspan x="0" y="0" class="t5">PCD8544
+</tspan>
+		</text>
+		<path id="Path 58" class="s0" d="m63.48 52.01l4.32-7.2m0 0l4.32 7.2m-4.32 7.2v-14.4"/>
+		<text id="+3.3V" transform="translate(51,35.9)">
+			<tspan x="0" y="0" class="t5">+3.3V
+</tspan>
+		</text>
+		<path id="Path 60" class="s0" d="m308.28 30.41l4.32-7.2m0 0l4.32 7.2m-4.32 7.2v-14.4"/>
+		<text id="+3.3V" transform="translate(295.8,14.3)">
+			<tspan x="0" y="0" class="t5">+3.3V
+</tspan>
+		</text>
+		<path id="Path 62" class="s7" d="m175.8 73.61h216v374.4h-216z"/>
+		<path id="Path 63" class="s0" d="m255 73.61l7.2 3.6v10.8h3.6m-1.44-5.76v-1.44h1.44v14.4h1.44v-1.44m-1.44-5.76l7.2-7.2v14.4zm18-14.4l-7.2 3.6v10.8h-3.6m10.8 360l7.2-3.6v-39.6h97.2l3.6-7.2m-216-216h-21.6"/>
+		<text id="GPIO0" transform="translate(180,187.1)">
+			<tspan x="0" y="0" class="t5">GPIO0
+</tspan>
+		</text>
+		<text id="1" transform="translate(160.9,180.8)">
+			<tspan x="0" y="0" class="t8">1
+</tspan>
+		</text>
+		<path id="Path 66" fill-rule="evenodd" class="s0" d="m175.8 196.01h-21.6"/>
+		<text id="GPIO1" transform="translate(180,201.5)">
+			<tspan x="0" y="0" class="t5">GPIO1
+</tspan>
+		</text>
+		<text id="2" transform="translate(160.9,195.2)">
+			<tspan x="0" y="0" class="t8">2
+</tspan>
+		</text>
+		<path id="Path 69" fill-rule="evenodd" class="s0" d="m283.8 448.01v21.6"/>
+		<text id="GND" style="transform: matrix(0,-1,1,0,289.263,443.84)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<text id="3" style="transform: matrix(0,-1,1,0,283.035,462.956)">
+			<tspan x="0" y="0" class="t8">3
+</tspan>
+		</text>
+		<path id="Path 72" fill-rule="evenodd" class="s0" d="m175.8 210.41h-21.6"/>
+		<text id="GPIO2" transform="translate(180,215.9)">
+			<tspan x="0" y="0" class="t5">GPIO2
+</tspan>
+		</text>
+		<text id="4" transform="translate(160.9,209.6)">
+			<tspan x="0" y="0" class="t8">4
+</tspan>
+		</text>
+		<path id="Path 75" fill-rule="evenodd" class="s0" d="m175.8 224.81h-21.6"/>
+		<text id="GPIO3" transform="translate(180,230.3)">
+			<tspan x="0" y="0" class="t5">GPIO3
+</tspan>
+		</text>
+		<text id="5" transform="translate(160.9,224)">
+			<tspan x="0" y="0" class="t8">5
+</tspan>
+		</text>
+		<path id="Path 78" fill-rule="evenodd" class="s0" d="m175.8 239.21h-21.6"/>
+		<text id="GPIO4" transform="translate(180,244.7)">
+			<tspan x="0" y="0" class="t5">GPIO4
+</tspan>
+		</text>
+		<text id="6" transform="translate(160.9,238.4)">
+			<tspan x="0" y="0" class="t8">6
+</tspan>
+		</text>
+		<path id="Path 81" fill-rule="evenodd" class="s0" d="m175.8 253.61h-21.6"/>
+		<text id="GPIO5" transform="translate(180,259.1)">
+			<tspan x="0" y="0" class="t5">GPIO5
+</tspan>
+		</text>
+		<text id="7" transform="translate(160.9,252.8)">
+			<tspan x="0" y="0" class="t8">7
+</tspan>
+		</text>
+		<path id="Path 84" fill-rule="evenodd" class="s0" d="m175.8 268.01h-21.6"/>
+		<text id="GPIO6" transform="translate(180,273.5)">
+			<tspan x="0" y="0" class="t5">GPIO6
+</tspan>
+		</text>
+		<text id="9" transform="translate(160.9,267.2)">
+			<tspan x="0" y="0" class="t8">9
+</tspan>
+		</text>
+		<path id="Path 87" fill-rule="evenodd" class="s0" d="m175.8 282.41h-21.6"/>
+		<text id="GPIO7" transform="translate(180,287.9)">
+			<tspan x="0" y="0" class="t5">GPIO7
+</tspan>
+		</text>
+		<text id="10" transform="translate(157.4,281.6)">
+			<tspan x="0" y="0" class="t8">10
+</tspan>
+		</text>
+		<path id="Path 90" fill-rule="evenodd" class="s0" d="m175.8 296.81h-21.6"/>
+		<text id="GPIO8" transform="translate(180,302.3)">
+			<tspan x="0" y="0" class="t5">GPIO8
+</tspan>
+		</text>
+		<text id="11" transform="translate(157.4,296)">
+			<tspan x="0" y="0" class="t8">11
+</tspan>
+		</text>
+		<path id="Path 93" fill-rule="evenodd" class="s0" d="m175.8 311.21h-21.6"/>
+		<text id="GPIO9" transform="translate(180,316.7)">
+			<tspan x="0" y="0" class="t5">GPIO9
+</tspan>
+		</text>
+		<text id="12" transform="translate(157.4,310.4)">
+			<tspan x="0" y="0" class="t8">12
+</tspan>
+		</text>
+		<path id="Path 96" fill-rule="evenodd" class="s0" d="m175.8 325.61h-21.6"/>
+		<text id="GPIO10" transform="translate(180,331.1)">
+			<tspan x="0" y="0" class="t5">GPIO10
+</tspan>
+		</text>
+		<text id="14" transform="translate(157.4,324.8)">
+			<tspan x="0" y="0" class="t8">14
+</tspan>
+		</text>
+		<path id="Path 99" fill-rule="evenodd" class="s0" d="m175.8 340.01h-21.6"/>
+		<text id="GPIO11" transform="translate(180,345.5)">
+			<tspan x="0" y="0" class="t5">GPIO11
+</tspan>
+		</text>
+		<text id="15" transform="translate(157.4,339.2)">
+			<tspan x="0" y="0" class="t8">15
+</tspan>
+		</text>
+		<path id="Path 102" fill-rule="evenodd" class="s0" d="m175.8 354.41h-21.6"/>
+		<text id="GPIO12" transform="translate(180,359.9)">
+			<tspan x="0" y="0" class="t5">GPIO12
+</tspan>
+		</text>
+		<text id="16" transform="translate(157.4,353.6)">
+			<tspan x="0" y="0" class="t8">16
+</tspan>
+		</text>
+		<path id="Path 105" fill-rule="evenodd" class="s0" d="m175.8 368.81h-21.6"/>
+		<text id="GPIO13" transform="translate(180,374.3)">
+			<tspan x="0" y="0" class="t5">GPIO13
+</tspan>
+		</text>
+		<text id="17" transform="translate(157.4,368)">
+			<tspan x="0" y="0" class="t8">17
+</tspan>
+		</text>
+		<path id="Path 108" fill-rule="evenodd" class="s0" d="m175.8 383.21h-21.6"/>
+		<text id="GPIO14" transform="translate(180,388.7)">
+			<tspan x="0" y="0" class="t5">GPIO14
+</tspan>
+		</text>
+		<text id="19" transform="translate(157.4,382.4)">
+			<tspan x="0" y="0" class="t8">19
+</tspan>
+		</text>
+		<path id="Path 111" fill-rule="evenodd" class="s0" d="m175.8 397.61h-21.6"/>
+		<text id="GPIO15" transform="translate(180,403.1)">
+			<tspan x="0" y="0" class="t5">GPIO15
+</tspan>
+		</text>
+		<text id="20" transform="translate(157.4,396.8)">
+			<tspan x="0" y="0" class="t8">20
+</tspan>
+		</text>
+		<path id="Path 114" fill-rule="evenodd" class="s0" d="m391.8 196.01h21.6"/>
+		<text id="GPIO16" transform="translate(347.1,201.5)">
+			<tspan x="0" y="0" class="t5">GPIO16
+</tspan>
+		</text>
+		<text id="21" transform="translate(395,195.2)">
+			<tspan x="0" y="0" class="t8">21
+</tspan>
+		</text>
+		<path id="Path 117" fill-rule="evenodd" class="s0" d="m391.8 210.41h21.6"/>
+		<text id="GPIO17" transform="translate(347.1,215.9)">
+			<tspan x="0" y="0" class="t5">GPIO17
+</tspan>
+		</text>
+		<text id="22" transform="translate(395,209.6)">
+			<tspan x="0" y="0" class="t8">22
+</tspan>
+		</text>
+		<path id="Path 120" fill-rule="evenodd" class="s0" d="m391.8 224.81h21.6"/>
+		<text id="GPIO18" transform="translate(347.1,230.3)">
+			<tspan x="0" y="0" class="t5">GPIO18
+</tspan>
+		</text>
+		<text id="24" transform="translate(395,224)">
+			<tspan x="0" y="0" class="t8">24
+</tspan>
+		</text>
+		<path id="Path 123" fill-rule="evenodd" class="s0" d="m391.8 239.21h21.6"/>
+		<text id="GPIO19" transform="translate(347.1,244.7)">
+			<tspan x="0" y="0" class="t5">GPIO19
+</tspan>
+		</text>
+		<text id="25" transform="translate(395,238.4)">
+			<tspan x="0" y="0" class="t8">25
+</tspan>
+		</text>
+		<path id="Path 126" fill-rule="evenodd" class="s0" d="m391.8 253.61h21.6"/>
+		<text id="GPIO20" transform="translate(347.1,259.1)">
+			<tspan x="0" y="0" class="t5">GPIO20
+</tspan>
+		</text>
+		<text id="26" transform="translate(395,252.8)">
+			<tspan x="0" y="0" class="t8">26
+</tspan>
+		</text>
+		<path id="Path 129" fill-rule="evenodd" class="s0" d="m391.8 268.01h21.6"/>
+		<text id="GPIO21" transform="translate(347.1,273.5)">
+			<tspan x="0" y="0" class="t5">GPIO21
+</tspan>
+		</text>
+		<text id="27" transform="translate(395,267.2)">
+			<tspan x="0" y="0" class="t8">27
+</tspan>
+		</text>
+		<path id="Path 132" fill-rule="evenodd" class="s0" d="m391.8 282.41h21.6"/>
+		<text id="GPIO22" transform="translate(347.1,287.9)">
+			<tspan x="0" y="0" class="t5">GPIO22
+</tspan>
+		</text>
+		<text id="29" transform="translate(395,281.6)">
+			<tspan x="0" y="0" class="t8">29
+</tspan>
+		</text>
+		<path id="Path 135" fill-rule="evenodd" class="s0" d="m175.8 138.41h-21.6"/>
+		<text id="RUN" transform="translate(180,143.9)">
+			<tspan x="0" y="0" class="t5">RUN
+</tspan>
+		</text>
+		<text id="30" transform="translate(157.4,137.6)">
+			<tspan x="0" y="0" class="t8">30
+</tspan>
+		</text>
+		<path id="Path 138" fill-rule="evenodd" class="s0" d="m391.8 340.01h21.6"/>
+		<text id="GPIO26_ADC0" transform="translate(314.2,345.5)">
+			<tspan x="0" y="0" class="t5">GPIO26_ADC0
+</tspan>
+		</text>
+		<text id="31" transform="translate(395,339.2)">
+			<tspan x="0" y="0" class="t8">31
+</tspan>
+		</text>
+		<path id="Path 141" fill-rule="evenodd" class="s0" d="m391.8 354.41h21.6"/>
+		<text id="GPIO27_ADC1" transform="translate(314.2,359.9)">
+			<tspan x="0" y="0" class="t5">GPIO27_ADC1
+</tspan>
+		</text>
+		<text id="32" transform="translate(395,353.6)">
+			<tspan x="0" y="0" class="t8">32
+</tspan>
+		</text>
+		<path id="Path 144" fill-rule="evenodd" class="s0" d="m391.8 397.61h21.6"/>
+		<text id="AGND" transform="translate(358.1,403.1)">
+			<tspan x="0" y="0" class="t5">AGND
+</tspan>
+		</text>
+		<text id="33" transform="translate(395,396.8)">
+			<tspan x="0" y="0" class="t8">33
+</tspan>
+		</text>
+		<path id="Path 147" fill-rule="evenodd" class="s0" d="m391.8 368.81h21.6"/>
+		<text id="GPIO28_ADC2" transform="translate(314.2,374.3)">
+			<tspan x="0" y="0" class="t5">GPIO28_ADC2
+</tspan>
+		</text>
+		<text id="34" transform="translate(395,368)">
+			<tspan x="0" y="0" class="t8">34
+</tspan>
+		</text>
+		<path id="Path 150" fill-rule="evenodd" class="s0" d="m391.8 311.21h21.6"/>
+		<text id="ADC_VREF" transform="translate(334.1,316.7)">
+			<tspan x="0" y="0" class="t5">ADC_VREF
+</tspan>
+		</text>
+		<text id="35" transform="translate(395,310.4)">
+			<tspan x="0" y="0" class="t8">35
+</tspan>
+		</text>
+		<path id="Path 153" fill-rule="evenodd" class="s0" d="m312.6 73.61v-21.6"/>
+		<text id="3V3" style="transform: matrix(0,-1,1,0,318.063,99.102)">
+			<tspan x="0" y="0" class="t5">3V3
+</tspan>
+		</text>
+		<text id="36" style="transform: matrix(0,-1,1,0,311.835,70.385)">
+			<tspan x="0" y="0" class="t8">36
+</tspan>
+		</text>
+		<path id="Path 156" fill-rule="evenodd" class="s0" d="m175.8 152.81h-21.6"/>
+		<text id="3V3_EN" transform="translate(180,158.3)">
+			<tspan x="0" y="0" class="t5">3V3_EN
+</tspan>
+		</text>
+		<text id="37" transform="translate(157.4,152)">
+			<tspan x="0" y="0" class="t8">37
+</tspan>
+		</text>
+		<path id="Path 159" fill-rule="evenodd" class="s0" d="m255 73.61v-21.6"/>
+		<text id="VSYS" style="transform: matrix(0,-1,1,0,260.463,105.273)">
+			<tspan x="0" y="0" class="t5">VSYS
+</tspan>
+		</text>
+		<text id="39" style="transform: matrix(0,-1,1,0,254.235,70.385)">
+			<tspan x="0" y="0" class="t8">39
+</tspan>
+		</text>
+		<path id="Path 162" fill-rule="evenodd" class="s0" d="m283.8 73.61v-21.6"/>
+		<text id="VBUS" style="transform: matrix(0,-1,1,0,289.263,106.988)">
+			<tspan x="0" y="0" class="t5">VBUS
+</tspan>
+		</text>
+		<text id="40" style="transform: matrix(0,-1,1,0,283.035,70.385)">
+			<tspan x="0" y="0" class="t8">40
+</tspan>
+		</text>
+		<text id="A1" transform="translate(295.9,467.9)">
+			<tspan x="0" y="0" class="t5">A1
+</tspan>
+		</text>
+		<text id="RaspberryPi_Pico_W" transform="translate(295.9,482.3)">
+			<tspan x="0" y="0" class="t5">RaspberryPi_Pico_W
+</tspan>
+		</text>
+		<path id="Path 167" class="s6" d="m510.6 282.41h-64.8v36h64.8z"/>
+		<path id="Path 168" class="s0" d="m474.6 311.21c0-1.99 1.61-3.6 3.6-3.6 1.99 0 3.6 1.61 3.6 3.6 0 1.98-1.61 3.6-3.6 3.6-1.99 0-3.6-1.62-3.6-3.6zm25.2 7.2v14.4"/>
+		<text id="GND" style="transform: matrix(0,-1,1,0,505.263,315.68)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<path id="Path 170" fill-rule="evenodd" class="s0" d="m478.2 282.41v-14.4"/>
+		<text id="VCC" style="transform: matrix(0,-1,1,0,483.663,307.148)">
+			<tspan x="0" y="0" class="t5">VCC
+</tspan>
+		</text>
+		<path id="Path 172" fill-rule="evenodd" class="s0" d="m456.6 318.41v14.4"/>
+		<text id="OUT" style="transform: matrix(0,-1,1,0,462.063,315.68)">
+			<tspan x="0" y="0" class="t5">OUT
+</tspan>
+		</text>
+		<text id="MAX4466 Module" transform="translate(483.9,279.2)">
+			<tspan x="0" y="0" class="t5">MAX4466 Module
+</tspan>
+		</text>
+		<path id="Path 175" fill-rule="evenodd" class="s0" d="m283.8 484.01v7.2h7.2l-7.2 7.2-7.2-7.2h7.2"/>
+		<text id="GND" transform="translate(272.1,518.3)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<path id="Path 177" class="s0" d="m473.88 246.41l4.32-7.2m0 0l4.32 7.2m-4.32 7.2v-14.4"/>
+		<text id="+3.3V" transform="translate(461.4,230.3)">
+			<tspan x="0" y="0" class="t5">+3.3V
+</tspan>
+		</text>
+		<path id="Path 179" fill-rule="evenodd" class="s0" d="m442.2 210.41v7.2h7.2l-7.2 7.2-7.2-7.2h7.2"/>
+		<text id="GND" transform="translate(430.5,244.7)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<path id="Path 181" class="s7" d="m471 160.01h36v43.2h-36z"/>
+		<path id="Path 182" class="s0" d="m471 166.49h7.2v1.44h-7.2zm0 14.4h7.2v1.44h-7.2zm0 14.4h7.2v1.44h-7.2zm0-28.08h-21.6"/>
+		<text id="VCC" transform="translate(476.6,172.7)">
+			<tspan x="0" y="0" class="t5">VCC
+</tspan>
+		</text>
+		<text id="1" transform="translate(456.1,166.4)">
+			<tspan x="0" y="0" class="t8">1
+</tspan>
+		</text>
+		<path id="Path 185" fill-rule="evenodd" class="s0" d="m471 181.61h-21.6"/>
+		<text id="GND" transform="translate(476.6,187.1)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<text id="2" transform="translate(456.1,180.8)">
+			<tspan x="0" y="0" class="t8">2
+</tspan>
+		</text>
+		<path id="Path 188" fill-rule="evenodd" class="s0" d="m471 196.01h-21.6"/>
+		<text id="DATA" transform="translate(476.6,201.5)">
+			<tspan x="0" y="0" class="t5">DATA
+</tspan>
+		</text>
+		<text id="3" transform="translate(456.1,195.2)">
+			<tspan x="0" y="0" class="t8">3
+</tspan>
+		</text>
+		<text id="LED Strip" transform="translate(511.2,187.1)">
+			<tspan x="0" y="0" class="t5">LED Strip
+</tspan>
+		</text>
+		<path id="Path 192" class="s9" d="m442.2 181.61v28.8m-28.8-14.4h36m28.8 57.6v14.4m-194.4 201.6v14.4m172.8-151.2v7.2m43.2 57.6v-64.8m-86.4 64.8h86.4m-86.4-57.6h43.2m-14.4-158.4h7.2m-7.2-14.4h7.2m-136.8-115.2v-14.4m129.6 100.8v28.8m-403.2 14.4v144m72-144v7.2m-57.6-7.2v216m-28.8-216v158.4m43.2-158.4v57.6m14.4-57.6v43.2m-14.4 14.4h86.4m-72-14.4h72m-115.2 100.8h115.2m-129.6 14.4h129.6m-100.8 57.6h100.8m-57.6-187.2h57.6m-86.4-136.8v-14.4m28.8 122.4v28.8"/>
+		<path id="Path 193" class="s10" d="m409.94 365.35l6.92 6.91m0-6.91l-6.92 6.91m-158.4-323.71l6.92 6.91m0-6.91l-6.92 6.91m-100.8 79.49l6.92 6.91m0-6.91l-6.92 6.91m0 7.49l6.92 6.91m0-6.91l-6.92 6.91m0 21.89l6.92 6.91m0-6.91l-6.92 6.91m0 65.09l6.92 6.91m0-6.91l-6.92 6.91m0 7.49l6.92 6.91m0-6.91l-6.92 6.91m0 7.49l6.92 6.91m0-6.91l-6.92 6.91m0 7.49l6.92 6.91m0-6.91l-6.92 6.91m129.6-251.71l6.92 6.91m0-6.91l-6.92 6.91m-129.6 137.09l6.92 6.91m0-6.91l-6.92 6.91m259.2 50.69l6.92 6.91m0-6.91l-6.92 6.91m0 93.89l6.92 6.91m0-6.91l-6.92 6.91m0-50.11l6.92 6.91m0-6.91l-6.92 6.91m-259.2-6.91l6.92 6.91m0-6.91l-6.92 6.91m0 36.29l6.92 6.91m0-6.91l-6.92 6.91m259.2-93.31l6.92 6.91m0-6.91l-6.92 6.91m0 7.49l6.92 6.91m0-6.91l-6.92 6.91m0-64.51l6.92 6.91m0-6.91l-6.92 6.91m-259.2 137.09l6.92 6.91m0-6.91l-6.92 6.91m0 7.49l6.92 6.91m0-6.91l-6.92 6.91m259.2-150.91l6.92 6.91m0-6.91l-6.92 6.91m0-35.71l6.92 6.91m0-6.91l-6.92 6.91"/>
+		<text id="A1" transform="translate(295.9,467.9)">
+			<tspan x="0" y="0" class="t5">A1
+</tspan>
+		</text>
+		<text id="RaspberryPi_Pico_W" transform="translate(295.9,482.3)">
+			<tspan x="0" y="0" class="t5">RaspberryPi_Pico_W
+</tspan>
+		</text>
+		<path id="Path 196" fill-rule="evenodd" class="s0" d="m175.8 181.61h-21.6"/>
+		<text id="GPIO0" transform="translate(180,187.1)">
+			<tspan x="0" y="0" class="t5">GPIO0
+</tspan>
+		</text>
+		<text id="1" transform="translate(160.9,180.8)">
+			<tspan x="0" y="0" class="t8">1
+</tspan>
+		</text>
+		<path id="Path 199" fill-rule="evenodd" class="s0" d="m175.8 196.01h-21.6"/>
+		<text id="GPIO1" transform="translate(180,201.5)">
+			<tspan x="0" y="0" class="t5">GPIO1
+</tspan>
+		</text>
+		<text id="2" transform="translate(160.9,195.2)">
+			<tspan x="0" y="0" class="t8">2
+</tspan>
+		</text>
+		<path id="Path 202" fill-rule="evenodd" class="s0" d="m283.8 448.01v21.6"/>
+		<text id="GND" style="transform: matrix(0,-1,1,0,289.263,443.84)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+		<text id="3" style="transform: matrix(0,-1,1,0,283.035,462.956)">
+			<tspan x="0" y="0" class="t8">3
+</tspan>
+		</text>
+		<path id="Path 205" fill-rule="evenodd" class="s0" d="m175.8 210.41h-21.6"/>
+		<text id="GPIO2" transform="translate(180,215.9)">
+			<tspan x="0" y="0" class="t5">GPIO2
+</tspan>
+		</text>
+		<text id="4" transform="translate(160.9,209.6)">
+			<tspan x="0" y="0" class="t8">4
+</tspan>
+		</text>
+		<path id="Path 208" fill-rule="evenodd" class="s0" d="m175.8 224.81h-21.6"/>
+		<text id="GPIO3" transform="translate(180,230.3)">
+			<tspan x="0" y="0" class="t5">GPIO3
+</tspan>
+		</text>
+		<text id="5" transform="translate(160.9,224)">
+			<tspan x="0" y="0" class="t8">5
+</tspan>
+		</text>
+		<path id="Path 211" fill-rule="evenodd" class="s0" d="m175.8 239.21h-21.6"/>
+		<text id="GPIO4" transform="translate(180,244.7)">
+			<tspan x="0" y="0" class="t5">GPIO4
+</tspan>
+		</text>
+		<text id="6" transform="translate(160.9,238.4)">
+			<tspan x="0" y="0" class="t8">6
+</tspan>
+		</text>
+		<path id="Path 214" fill-rule="evenodd" class="s0" d="m175.8 253.61h-21.6"/>
+		<text id="GPIO5" transform="translate(180,259.1)">
+			<tspan x="0" y="0" class="t5">GPIO5
+</tspan>
+		</text>
+		<text id="7" transform="translate(160.9,252.8)">
+			<tspan x="0" y="0" class="t8">7
+</tspan>
+		</text>
+		<path id="Path 217" fill-rule="evenodd" class="s0" d="m175.8 268.01h-21.6"/>
+		<text id="GPIO6" transform="translate(180,273.5)">
+			<tspan x="0" y="0" class="t5">GPIO6
+</tspan>
+		</text>
+		<text id="9" transform="translate(160.9,267.2)">
+			<tspan x="0" y="0" class="t8">9
+</tspan>
+		</text>
+		<path id="Path 220" fill-rule="evenodd" class="s0" d="m175.8 282.41h-21.6"/>
+		<text id="GPIO7" transform="translate(180,287.9)">
+			<tspan x="0" y="0" class="t5">GPIO7
+</tspan>
+		</text>
+		<text id="10" transform="translate(157.4,281.6)">
+			<tspan x="0" y="0" class="t8">10
+</tspan>
+		</text>
+		<path id="Path 223" fill-rule="evenodd" class="s0" d="m175.8 296.81h-21.6"/>
+		<text id="GPIO8" transform="translate(180,302.3)">
+			<tspan x="0" y="0" class="t5">GPIO8
+</tspan>
+		</text>
+		<text id="11" transform="translate(157.4,296)">
+			<tspan x="0" y="0" class="t8">11
+</tspan>
+		</text>
+		<path id="Path 226" fill-rule="evenodd" class="s0" d="m175.8 311.21h-21.6"/>
+		<text id="GPIO9" transform="translate(180,316.7)">
+			<tspan x="0" y="0" class="t5">GPIO9
+</tspan>
+		</text>
+		<text id="12" transform="translate(157.4,310.4)">
+			<tspan x="0" y="0" class="t8">12
+</tspan>
+		</text>
+		<path id="Path 229" fill-rule="evenodd" class="s0" d="m175.8 325.61h-21.6"/>
+		<text id="GPIO10" transform="translate(180,331.1)">
+			<tspan x="0" y="0" class="t5">GPIO10
+</tspan>
+		</text>
+		<text id="14" transform="translate(157.4,324.8)">
+			<tspan x="0" y="0" class="t8">14
+</tspan>
+		</text>
+		<path id="Path 232" fill-rule="evenodd" class="s0" d="m175.8 340.01h-21.6"/>
+		<text id="GPIO11" transform="translate(180,345.5)">
+			<tspan x="0" y="0" class="t5">GPIO11
+</tspan>
+		</text>
+		<text id="15" transform="translate(157.4,339.2)">
+			<tspan x="0" y="0" class="t8">15
+</tspan>
+		</text>
+		<path id="Path 235" fill-rule="evenodd" class="s0" d="m175.8 354.41h-21.6"/>
+		<text id="GPIO12" transform="translate(180,359.9)">
+			<tspan x="0" y="0" class="t5">GPIO12
+</tspan>
+		</text>
+		<text id="16" transform="translate(157.4,353.6)">
+			<tspan x="0" y="0" class="t8">16
+</tspan>
+		</text>
+		<path id="Path 238" fill-rule="evenodd" class="s0" d="m175.8 368.81h-21.6"/>
+		<text id="GPIO13" transform="translate(180,374.3)">
+			<tspan x="0" y="0" class="t5">GPIO13
+</tspan>
+		</text>
+		<text id="17" transform="translate(157.4,368)">
+			<tspan x="0" y="0" class="t8">17
+</tspan>
+		</text>
+		<path id="Path 241" fill-rule="evenodd" class="s0" d="m175.8 383.21h-21.6"/>
+		<text id="GPIO14" transform="translate(180,388.7)">
+			<tspan x="0" y="0" class="t5">GPIO14
+</tspan>
+		</text>
+		<text id="19" transform="translate(157.4,382.4)">
+			<tspan x="0" y="0" class="t8">19
+</tspan>
+		</text>
+		<path id="Path 244" fill-rule="evenodd" class="s0" d="m175.8 397.61h-21.6"/>
+		<text id="GPIO15" transform="translate(180,403.1)">
+			<tspan x="0" y="0" class="t5">GPIO15
+</tspan>
+		</text>
+		<text id="20" transform="translate(157.4,396.8)">
+			<tspan x="0" y="0" class="t8">20
+</tspan>
+		</text>
+		<path id="Path 247" fill-rule="evenodd" class="s0" d="m391.8 196.01h21.6"/>
+		<text id="GPIO16" transform="translate(347.1,201.5)">
+			<tspan x="0" y="0" class="t5">GPIO16
+</tspan>
+		</text>
+		<text id="21" transform="translate(395,195.2)">
+			<tspan x="0" y="0" class="t8">21
+</tspan>
+		</text>
+		<path id="Path 250" fill-rule="evenodd" class="s0" d="m391.8 210.41h21.6"/>
+		<text id="GPIO17" transform="translate(347.1,215.9)">
+			<tspan x="0" y="0" class="t5">GPIO17
+</tspan>
+		</text>
+		<text id="22" transform="translate(395,209.6)">
+			<tspan x="0" y="0" class="t8">22
+</tspan>
+		</text>
+		<path id="Path 253" fill-rule="evenodd" class="s0" d="m391.8 224.81h21.6"/>
+		<text id="GPIO18" transform="translate(347.1,230.3)">
+			<tspan x="0" y="0" class="t5">GPIO18
+</tspan>
+		</text>
+		<text id="24" transform="translate(395,224)">
+			<tspan x="0" y="0" class="t8">24
+</tspan>
+		</text>
+		<path id="Path 256" fill-rule="evenodd" class="s0" d="m391.8 239.21h21.6"/>
+		<text id="GPIO19" transform="translate(347.1,244.7)">
+			<tspan x="0" y="0" class="t5">GPIO19
+</tspan>
+		</text>
+		<text id="25" transform="translate(395,238.4)">
+			<tspan x="0" y="0" class="t8">25
+</tspan>
+		</text>
+		<path id="Path 259" fill-rule="evenodd" class="s0" d="m391.8 253.61h21.6"/>
+		<text id="GPIO20" transform="translate(347.1,259.1)">
+			<tspan x="0" y="0" class="t5">GPIO20
+</tspan>
+		</text>
+		<text id="26" transform="translate(395,252.8)">
+			<tspan x="0" y="0" class="t8">26
+</tspan>
+		</text>
+		<path id="Path 262" fill-rule="evenodd" class="s0" d="m391.8 268.01h21.6"/>
+		<text id="GPIO21" transform="translate(347.1,273.5)">
+			<tspan x="0" y="0" class="t5">GPIO21
+</tspan>
+		</text>
+		<text id="27" transform="translate(395,267.2)">
+			<tspan x="0" y="0" class="t8">27
+</tspan>
+		</text>
+		<path id="Path 265" fill-rule="evenodd" class="s0" d="m391.8 282.41h21.6"/>
+		<text id="GPIO22" transform="translate(347.1,287.9)">
+			<tspan x="0" y="0" class="t5">GPIO22
+</tspan>
+		</text>
+		<text id="29" transform="translate(395,281.6)">
+			<tspan x="0" y="0" class="t8">29
+</tspan>
+		</text>
+		<path id="Path 268" fill-rule="evenodd" class="s0" d="m175.8 138.41h-21.6"/>
+		<text id="RUN" transform="translate(180,143.9)">
+			<tspan x="0" y="0" class="t5">RUN
+</tspan>
+		</text>
+		<text id="30" transform="translate(157.4,137.6)">
+			<tspan x="0" y="0" class="t8">30
+</tspan>
+		</text>
+		<path id="Path 271" fill-rule="evenodd" class="s0" d="m391.8 340.01h21.6"/>
+		<text id="GPIO26_ADC0" transform="translate(314.2,345.5)">
+			<tspan x="0" y="0" class="t5">GPIO26_ADC0
+</tspan>
+		</text>
+		<text id="31" transform="translate(395,339.2)">
+			<tspan x="0" y="0" class="t8">31
+</tspan>
+		</text>
+		<path id="Path 274" fill-rule="evenodd" class="s0" d="m391.8 354.41h21.6"/>
+		<text id="GPIO27_ADC1" transform="translate(314.2,359.9)">
+			<tspan x="0" y="0" class="t5">GPIO27_ADC1
+</tspan>
+		</text>
+		<text id="32" transform="translate(395,353.6)">
+			<tspan x="0" y="0" class="t8">32
+</tspan>
+		</text>
+		<path id="Path 277" fill-rule="evenodd" class="s0" d="m391.8 397.61h21.6"/>
+		<text id="AGND" transform="translate(358.1,403.1)">
+			<tspan x="0" y="0" class="t5">AGND
+</tspan>
+		</text>
+		<text id="33" transform="translate(395,396.8)">
+			<tspan x="0" y="0" class="t8">33
+</tspan>
+		</text>
+		<path id="Path 280" fill-rule="evenodd" class="s0" d="m391.8 368.81h21.6"/>
+		<text id="GPIO28_ADC2" transform="translate(314.2,374.3)">
+			<tspan x="0" y="0" class="t5">GPIO28_ADC2
+</tspan>
+		</text>
+		<text id="34" transform="translate(395,368)">
+			<tspan x="0" y="0" class="t8">34
+</tspan>
+		</text>
+		<path id="Path 283" fill-rule="evenodd" class="s0" d="m391.8 311.21h21.6"/>
+		<text id="ADC_VREF" transform="translate(334.1,316.7)">
+			<tspan x="0" y="0" class="t5">ADC_VREF
+</tspan>
+		</text>
+		<text id="35" transform="translate(395,310.4)">
+			<tspan x="0" y="0" class="t8">35
+</tspan>
+		</text>
+		<path id="Path 286" fill-rule="evenodd" class="s0" d="m312.6 73.61v-21.6"/>
+		<text id="3V3" style="transform: matrix(0,-1,1,0,318.063,99.102)">
+			<tspan x="0" y="0" class="t5">3V3
+</tspan>
+		</text>
+		<text id="36" style="transform: matrix(0,-1,1,0,311.835,70.385)">
+			<tspan x="0" y="0" class="t8">36
+</tspan>
+		</text>
+		<path id="Path 289" fill-rule="evenodd" class="s0" d="m175.8 152.81h-21.6"/>
+		<text id="3V3_EN" transform="translate(180,158.3)">
+			<tspan x="0" y="0" class="t5">3V3_EN
+</tspan>
+		</text>
+		<text id="37" transform="translate(157.4,152)">
+			<tspan x="0" y="0" class="t8">37
+</tspan>
+		</text>
+		<path id="Path 292" fill-rule="evenodd" class="s0" d="m255 73.61v-21.6"/>
+		<text id="VSYS" style="transform: matrix(0,-1,1,0,260.463,105.273)">
+			<tspan x="0" y="0" class="t5">VSYS
+</tspan>
+		</text>
+		<text id="39" style="transform: matrix(0,-1,1,0,254.235,70.385)">
+			<tspan x="0" y="0" class="t8">39
+</tspan>
+		</text>
+		<path id="Path 295" fill-rule="evenodd" class="s0" d="m283.8 73.61v-21.6"/>
+		<text id="VBUS" style="transform: matrix(0,-1,1,0,289.263,106.988)">
+			<tspan x="0" y="0" class="t5">VBUS
+</tspan>
+		</text>
+		<text id="40" style="transform: matrix(0,-1,1,0,283.035,70.385)">
+			<tspan x="0" y="0" class="t8">40
+</tspan>
+		</text>
+		<text id="GND" transform="translate(272.1,518.3)">
+			<tspan x="0" y="0" class="t5">GND
+</tspan>
+		</text>
+	</g>
+</svg>

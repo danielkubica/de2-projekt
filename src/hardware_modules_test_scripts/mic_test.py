@@ -18,7 +18,7 @@ from microphone import Microphone
 
 MODE = "stats"      # "stats", "dump" or "sweep"
 FS = 16000
-N = 512
+N = 1024
 
 # Pico W: put the 3V3 regulator into PWM mode. Without this, its ripple
 # shows up as a ~200 mV interfering tone in the mic signal.

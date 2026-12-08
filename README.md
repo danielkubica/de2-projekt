@@ -15,7 +15,7 @@ display module an a NeoPixel LED strip.
 
 ### Hardware wiring
 
-![Hardware wiring diagram](/readme_assets/hardware_wiring.svg)
+![Hardware wiring diagram](/readme_assets/schematic_white_background.svg)
 
 |   RP Pico W   | Micorphone Module (MAX4466) |
 |:-------------:|:---------------------------:|
@@ -24,7 +24,7 @@ display module an a NeoPixel LED strip.
 |     AGND      |             GND             |
 
 | RP Pico W | Nokia 5110 Module |
-|:---------:|:-----------------:|
+|---------:|:-----------------:|
 |   3.3V    |        VCC        |
 |    GP2    |        RST        |
 |    GP3    |        CS         |
@@ -36,7 +36,7 @@ display module an a NeoPixel LED strip.
 |    GND    |        GND        |
 
 | RP Pico W | NeoPixel LED Strip |
-|:----------|--------------------|
+|-----------|--------------------|
 | GP16      | DATA               |
 
 External 3.3V power supply will be used for powering the LED Strip. It
@@ -45,10 +45,21 @@ will share GND with the RP Pico W for common ground.
 ### Modules used
 
 | Module name                  | Documentation                                                                                  |
-|:-----------------------------|------------------------------------------------------------------------------------------------|
+|------------------------------|------------------------------------------------------------------------------------------------|
 | MAX4466 Microphone module    | [doc](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4465-MAX4469.pdf) |
 | Nokia 5110 module            | [doc](https://cdn.sparkfun.com/assets/b/1/b/e/f/Nokia5110.pdf)                                 |
 | NeoPixel Strip (WS2812 LEDs) | [doc](https://www.alldatasheet.com/datasheet-pdf/pdf/1179113/WORLDSEMI/WS2812B.html)           |
+
+### BOM
+
+| Module name                  |
+|------------------------------|
+| Raspberry Pi Pico W          |
+| MAX4466 Microphone module    |
+| Nokia 5110 module            |
+| NeoPixel Strip (WS2812 LEDs) |
+| External 3.3V power supply   |
+
 
 ### Program flow
 
@@ -137,7 +148,12 @@ Week 2:
 Week 3:
 - [x] Finilized the Spectrum class
 - [x] Initial LedStrip class 
-- [ ] Inital NokiaDisplay class
+- [x] Inital NokiaDisplay class
+
+Week 4:
+- [x] Poster
+- [x] Finalized workings of software modules
+- [x] Updated wiring schematic (KiCad)
 
 ---
 
