@@ -15,7 +15,7 @@ display module an a NeoPixel LED strip.
 
 ### Hardware wiring
 
-![Hardware wiring diagram](/readme_assets/schematic.svg)
+![Hardware wiring diagram](/readme_assets/schematic_white_background.svg)
 
 |   RP Pico W   | Micorphone Module (MAX4466) |
 |:-------------:|:---------------------------:|
