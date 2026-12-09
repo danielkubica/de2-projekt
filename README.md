@@ -133,6 +133,18 @@ stores testing scripts for the various hardware modules. Other
 directories, like `/src/audio` store functionality of a module which
 comprises of multiple files (to not clutter the root /src directory).
 
+### Showcase
+
+<img src="images/IMG_7575.JPEG" alt="Prototype setup" width="600">
+
+*Assembled hardware.*
+
+
+
+
+▶ **[Video demonstration](https://youtube.com/shorts/afoXyt1WijI)**
+
+
 ### Checklist
 
 Week 1:
