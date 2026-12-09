@@ -1,5 +1,7 @@
 """Audio spectrum: mic -> FFT -> 84 bar heights in pixels (0..height) for the display.
 
+Usage::
+
     spectrum = Spectrum()
     while True:
         spectrum.sample()
