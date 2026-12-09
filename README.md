@@ -112,9 +112,9 @@ is used, as well as the [Thonny IDE](https://thonny.org/).
 The specific roles might change, or team memebers chould work, help and
 contribute to other parts of the project, as time goes on. 
 
-- Jan Pánik: Implementation of Audio module
-- Matěj Berger: Implementation of Display module
-- Daniel Kubica: Implementation of LED controller module and administration of the git repository
+- Jan Pánik: Implementation of the Audio module
+- Matěj Berger: Implementation of the Display module and poster design
+- Daniel Kubica: Implementation of the LED controller module and administration of the git repository
 
 ### Directory structure
 
