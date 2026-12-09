@@ -89,7 +89,7 @@ simpler and easier to maintain:
 
 ### Tooling and micropython libraries in use
 
-TODO: Specify Micropython version used
+Micropython version used: [1.29.0](https://docs.micropython.org/en/v1.29.0/)
 
 For tooling the command line tool
 [mpremote](https://docs.micropython.org/en/latest/reference/mpremote.html)
@@ -112,9 +112,9 @@ is used, as well as the [Thonny IDE](https://thonny.org/).
 The specific roles might change, or team memebers chould work, help and
 contribute to other parts of the project, as time goes on. 
 
-- Jan Pánik: Implementation of Audio module
-- Matěj Berger: Implementation of Display module
-- Daniel Kubica: Implementation of LED controller module and administration of the git repository
+- Jan Pánik: Implementation of the Audio module
+- Matěj Berger: Implementation of the Display module and poster design
+- Daniel Kubica: Implementation of the LED controller module and administration of the git repository
 
 ### Directory structure
 
