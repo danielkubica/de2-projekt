@@ -89,7 +89,7 @@ simpler and easier to maintain:
 
 ### Tooling and micropython libraries in use
 
-TODO: Specify Micropython version used
+Micropython version used: [1.29.0](https://docs.micropython.org/en/v1.29.0/)
 
 For tooling the command line tool
 [mpremote](https://docs.micropython.org/en/latest/reference/mpremote.html)
