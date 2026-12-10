@@ -42,24 +42,19 @@ display module an a NeoPixel LED strip.
 External 3.3V power supply will be used for powering the LED Strip. It
 will share GND with the RP Pico W for common ground.
 
-### Modules used
+### BOM and Modules used
 
-| Module name                  | Documentation                                                                                  |
-|------------------------------|------------------------------------------------------------------------------------------------|
-| MAX4466 Microphone module    | [doc](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4465-MAX4469.pdf) |
-| Nokia 5110 module            | [doc](https://cdn.sparkfun.com/assets/b/1/b/e/f/Nokia5110.pdf)                                 |
-| NeoPixel Strip (WS2812 LEDs) | [doc](https://www.alldatasheet.com/datasheet-pdf/pdf/1179113/WORLDSEMI/WS2812B.html)           |
+| Module name                  | Qty   | Docs/Datasheet                                                                                                                   |
+|------------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------|
+| Raspberry Pi Pico W          | 1     | [datasheet](https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008312-DS-3-pico-w-datasheet.pdf) |
+| MAX4466 Microphone module    | 1     | [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4465-MAX4469.pdf)                             |
+| Nokia 5110 module            | 1     | [datasheet](https://cdn.sparkfun.com/assets/b/1/b/e/f/Nokia5110.pdf)                                                             |
+| NeoPixel Strip (WS2812 LEDs) | 1     | [datasheet](https://www.alldatasheet.com/datasheet-pdf/pdf/1179113/WORLDSEMI/WS2812B.html)                                       |
+| External 3.3VDC power supply | 1     | Any external 3.3VDC PS can be used which has enough power for the LEDs                                                           |
 
-### BOM
-
-| Module name                  |
-|------------------------------|
-| Raspberry Pi Pico W          |
-| MAX4466 Microphone module    |
-| Nokia 5110 module            |
-| NeoPixel Strip (WS2812 LEDs) |
-| External 3.3V power supply   |
-
+Note: We used a NeoPixel strip whith 40 LEDs. A longer or a shorter
+one can be used as well. Also, we used some jumper wires and a
+breadboard for the prototype.
 
 ### Program flow
 
@@ -132,6 +127,18 @@ library (`/src/lib/pcd8544.py`). `/src/hardware_module_test_scripts`
 stores testing scripts for the various hardware modules. Other
 directories, like `/src/audio` store functionality of a module which
 comprises of multiple files (to not clutter the root /src directory).
+
+### Showcase
+
+<img src="images/IMG_7575.JPEG" alt="Prototype setup" width="600">
+
+*Assembled hardware.*
+
+
+
+
+▶ **[Video demonstration](https://youtube.com/shorts/afoXyt1WijI)**
+
 
 ### Checklist
 
