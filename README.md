@@ -39,18 +39,24 @@ display module an a NeoPixel LED strip.
 |-----------|--------------------|
 | GP16      | DATA               |
 
+| RP Pico W | 10k Potentiometer |
+|-----------|-------------------|
+| GP 27     | Middle pin        |
+| VCC/GND   | Outer pins        |
+
 External 3.3V power supply will be used for powering the LED Strip. It
 will share GND with the RP Pico W for common ground.
 
 ### BOM and Modules used
 
-| Module name                  | Qty   | Docs/Datasheet                                                                                                                   |
-|------------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------|
-| Raspberry Pi Pico W          | 1     | [datasheet](https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008312-DS-3-pico-w-datasheet.pdf) |
-| MAX4466 Microphone module    | 1     | [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4465-MAX4469.pdf)                             |
-| Nokia 5110 module            | 1     | [datasheet](https://cdn.sparkfun.com/assets/b/1/b/e/f/Nokia5110.pdf)                                                             |
-| NeoPixel Strip (WS2812 LEDs) | 1     | [datasheet](https://www.alldatasheet.com/datasheet-pdf/pdf/1179113/WORLDSEMI/WS2812B.html)                                       |
-| External 3.3VDC power supply | 1     | Any external 3.3VDC PS can be used which has enough power for the LEDs                                                           |
+| Module name                     | Qty | Docs/Datasheet                                                                                                                   |
+|---------------------------------|-----|----------------------------------------------------------------------------------------------------------------------------------|
+| Raspberry Pi Pico W             | 1   | [datasheet](https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008312-DS-3-pico-w-datasheet.pdf) |
+| MAX4466 Microphone module       | 1   | [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4465-MAX4469.pdf)                             |
+| Nokia 5110 module               | 1   | [datasheet](https://cdn.sparkfun.com/assets/b/1/b/e/f/Nokia5110.pdf)                                                             |
+| NeoPixel Strip (WS2812 LEDs)    | 1   | [datasheet](https://www.alldatasheet.com/datasheet-pdf/pdf/1179113/WORLDSEMI/WS2812B.html)                                       |
+| External 3.3VDC power supply    | 1   | Any external 3.3VDC PS can be used which has enough power for the LEDs                                                           |
+| 10k potentiometer (panel mount) | 1   | [link](https://www.adafruit.com/product/562)                                                                                     |
 
 Note: We used a NeoPixel strip whith 40 LEDs. A longer or a shorter
 one can be used as well. Also, we used some jumper wires and a
